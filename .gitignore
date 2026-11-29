@@ -2,3 +2,8 @@
 releases/
 
 klfc
+/build/
+/dist/
+/.tools/
+/.venv/
+__pycache__/

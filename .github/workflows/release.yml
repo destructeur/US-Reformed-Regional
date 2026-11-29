@@ -1,0 +1,117 @@
+name: Manual release
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "New version tag, e.g. v0.1.0"
+        required: true
+        type: string
+      prerelease:
+        description: "Mark this draft as a prerelease"
+        required: true
+        default: true
+        type: boolean
+
+permissions:
+  contents: read
+
+concurrency:
+  group: manual-regional-release
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate version tag
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ inputs.tag }}
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          import re
+          import subprocess
+          import sys
+          tag = os.environ["TAG"]
+          if not re.fullmatch(r"v\d+\.\d+\.\d+(?:-[a-zA-Z0-9.-]+)?", tag):
+              raise SystemExit("Invalid version tag.")
+          sys.path.insert(0, "scripts")
+          from build_windows import windows_version
+          windows_version(tag)
+          tags = subprocess.check_output(
+              ["gh", "api", "--paginate", f"repos/{os.environ['GH_REPO']}/git/matching-refs/tags/"],
+              text=True,
+          )
+          decoder = json.JSONDecoder()
+          while tags.strip():
+              refs, end = decoder.raw_decode(tags.lstrip())
+              if any(ref["ref"] == f"refs/tags/{tag}" for ref in refs):
+                  raise SystemExit("This tag already exists; choose a fresh version.")
+              tags = tags.lstrip()[end:]
+          PY
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-dev.txt
+      - name: Install system rendering and validation dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends libcairo2 fonts-freefont-ttf libxkbcommon0 xkb-data gcc-mingw-w64-x86-64 gcc-mingw-w64-i686 wixl msitools
+      - run: python -m pip install -r requirements-dev.txt
+      - run: python scripts/generate.py --check
+      - run: python -m unittest discover -s tests -v
+      - run: python scripts/install_klfc.py
+      - name: Generate release archives
+        env:
+          TAG: ${{ inputs.tag }}
+        run: |
+          python scripts/build.py --version "$TAG"
+          python scripts/verify_build.py --version "$TAG"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: release-assets
+          path: dist/${{ inputs.tag }}/
+          if-no-files-found: error
+          retention-days: 14
+
+  draft:
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: release-assets
+          path: assets
+      - name: Create draft only; publication is a separate manual decision
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ inputs.tag }}
+          PRERELEASE: ${{ inputs.prerelease }}
+        run: |
+          cat > notes.md <<'EOF'
+          Regional QWERTY US layouts with AltGr characters and dead keys.
+
+          Includes fr-CA, fr-FR, fr-BE, fr-CH, es-ES, es-419, de-DE, pt-PT and pt-BR.
+          Separate archives per locale and platform contain an experimental Windows
+          x64 installer, KLC sources, AutoHotkey v1 and PKL; macOS keylayout; or
+          Linux XKB exports, with generated keyboard diagrams.
+
+          Review the diagrams and test installation, accents, Caps Lock, shortcuts
+          and uninstallation on each target OS before publishing this draft.
+          Verify downloads against SHA256SUMS. See the included README for limitations.
+          EOF
+          flags=()
+          if [ "$PRERELEASE" = true ]; then flags+=(--prerelease); fi
+          gh release create "$TAG" assets/* \
+            --repo "$GH_REPO" --target "$GITHUB_SHA" \
+            --draft "${flags[@]}" --title "US-Reformed-Regional $TAG" \
+            --notes-file notes.md

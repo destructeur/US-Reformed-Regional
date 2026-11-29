@@ -1,0 +1,162 @@
+{
+  "families": {
+    "fr": {
+      "A": ["à", "À"],
+      "Q": ["â", "Â"],
+      "W": ["û", "Û"],
+      "R": ["è", "È"],
+      "T": ["ê", "Ê"],
+      "Y": ["ï", "Ï"],
+      "U": ["ù", "Ù"],
+      "I": ["î", "Î"],
+      "O": ["œ", "Œ"],
+      "P": ["ô", "Ô"],
+      "K": ["ë", "Ë"],
+      "C": ["ç", "Ç"],
+      "V": ["©", "¢"],
+      ",": [" ", "…"]
+    },
+    "es": {
+      "C": ["ç", "Ç"],
+      "V": ["©", "¢"],
+      "3": ["³", "·"],
+      ",": ["º", "ª"]
+    },
+    "de": {
+      "A": ["ä", "Ä"],
+      "O": ["ö", "Ö"],
+      "U": ["ü", "Ü"],
+      "S": ["ß", "ẞ"],
+      "Q": ["„", "‚"],
+      "Y": ["ú", "Ú"],
+      "3": ["³", "§"]
+    },
+    "pt": {
+      "Q": ["à", "À"],
+      "W": ["â", "Â"],
+      "R": ["ê", "Ê"],
+      "T": ["ã", "Ã"],
+      "Y": ["õ", "Õ"],
+      "P": ["ô", "Ô"],
+      "C": ["ç", "Ç"],
+      "V": ["©", "¢"],
+      ",": ["º", "ª"]
+    }
+  },
+  "profiles": [
+    {
+      "locale": "fr-CA",
+      "label": "French (Canada)",
+      "name": "urfrca",
+      "localeId": "00000c0c",
+      "family": "fr",
+      "required": "àâéèêîôùçœæëïû",
+      "overrides": {
+        "O": ["ô", "Ô"],
+        "P": ["œ", "Œ"]
+      },
+      "references": ["ca(fr)", "ca(multi)"],
+      "rationale": "É on E, Ô on O and Œ on P, with direct shortcuts for common grave and circumflex letters."
+    },
+    {
+      "locale": "fr-FR",
+      "label": "French (France)",
+      "name": "urfrfr",
+      "localeId": "0000040c",
+      "family": "fr",
+      "required": "éèàùçœæâêîôëïû",
+      "overrides": {},
+      "references": ["fr(basic)", "fr(oss)"],
+      "rationale": "É on E, È on R, Œ on O and Æ on Z, with direct shortcuts for common French accents."
+    },
+    {
+      "locale": "fr-BE",
+      "label": "French (Belgium)",
+      "name": "urfrbe",
+      "localeId": "0000080c",
+      "family": "fr",
+      "required": "éèàùçœæâêîôëïû",
+      "overrides": {},
+      "references": ["be(basic)", "be(oss)"],
+      "rationale": "Shares the fr-FR mapping, including Œ on AltGr+O, with a Belgian installation locale."
+    },
+    {
+      "locale": "fr-CH",
+      "label": "French (Switzerland)",
+      "name": "urfrch",
+      "localeId": "0000100c",
+      "family": "fr",
+      "required": "éèàçäöüùœâêîôëû",
+      "overrides": {
+        "F": ["ä", "Ä"],
+        "G": ["ô", "Ô"],
+        "Y": ["ù", "Ù"],
+        "U": ["ü", "Ü"],
+        "O": ["ö", "Ö"],
+        "P": ["œ", "Œ"]
+      },
+      "references": ["ch(fr)", "ch(basic)"],
+      "rationale": "French accents and German umlauts: Ö on O, Ü on U, À on A, Ä on F, Ù on Y and Ô on G. Ï uses the dead diaeresis key."
+    },
+    {
+      "locale": "es-ES",
+      "label": "Spanish (Spain)",
+      "name": "ureses",
+      "localeId": "00000c0a",
+      "family": "es",
+      "required": "áéíóúñü¡¿ç·",
+      "overrides": {},
+      "references": ["es(basic)", "us(altgr-intl)"],
+      "rationale": "Acute vowels on their letters, Ñ on N and Ü on Y. Includes ¡, ¿, Ç and the middle dot."
+    },
+    {
+      "locale": "es-419",
+      "label": "Spanish (Latin America)",
+      "name": "ures419",
+      "localeId": "0000580a",
+      "family": "es",
+      "required": "áéíóúñü¡¿ç·",
+      "overrides": {},
+      "references": ["latam(basic)", "us(altgr-intl)"],
+      "rationale": "Shares the es-ES mapping, with a Latin American installation locale. Includes acute vowels, Ñ, Ü, ¡ and ¿."
+    },
+    {
+      "locale": "de-DE",
+      "label": "German (Germany)",
+      "name": "urdede",
+      "localeId": "00000407",
+      "family": "de",
+      "required": "äöüß",
+      "overrides": {},
+      "references": ["de(basic)", "us(altgr-intl)"],
+      "rationale": "Ä, Ö and Ü on their vowels; ß/ẞ on S, German opening quotation marks on Q, Ú on Y and § on Shift+AltGr+3. Y and Z keep their US positions."
+    },
+    {
+      "locale": "pt-PT",
+      "label": "Portuguese (Portugal)",
+      "name": "urptpt",
+      "localeId": "00000816",
+      "family": "pt",
+      "required": "áàâãéêíóôõúç",
+      "overrides": {},
+      "references": ["pt(basic)", "us(altgr-intl)"],
+      "rationale": "Acute vowels on their letters and Ç on C; À on Q, Â on W, Ê on R, Ã on T, Õ on Y and Ô on P."
+    },
+    {
+      "locale": "pt-BR",
+      "label": "Portuguese (Brazil)",
+      "name": "urptbr",
+      "localeId": "00000416",
+      "family": "pt",
+      "required": "ãõáàâéêíóôúç",
+      "overrides": {
+        "A": ["ã", "Ã"],
+        "T": ["á", "Á"],
+        "O": ["õ", "Õ"],
+        "Y": ["ó", "Ó"]
+      },
+      "references": ["br(abnt2)", "us(altgr-intl)"],
+      "rationale": "Prioritizes Ã on A and Õ on O; Á moves to T and Ó to Y. Other shortcuts match pt-PT."
+    }
+  ]
+}

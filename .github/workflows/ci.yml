@@ -1,0 +1,43 @@
+name: Build and verify
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-dev.txt
+      - name: Install system rendering and validation dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends libcairo2 fonts-freefont-ttf libxkbcommon0 xkb-data gcc-mingw-w64-x86-64 gcc-mingw-w64-i686 wixl msitools
+      - name: Install PNG renderer
+        run: python -m pip install -r requirements-dev.txt
+      - name: Verify committed diagrams and documentation
+        run: python scripts/generate.py --check
+      - name: Test regional invariants and generation
+        run: python -m unittest discover -s tests -v
+      - name: Install checksum-verified KLFC
+        run: python scripts/install_klfc.py
+      - name: Export and package every locale
+        run: python scripts/build.py
+      - name: Validate platform exports and archives
+        run: python scripts/verify_build.py --version preview
+      - uses: actions/upload-artifact@v4
+        with:
+          name: regional-preview
+          path: |
+            dist/preview/
+            build/previews/
+          if-no-files-found: error
+          retention-days: 14

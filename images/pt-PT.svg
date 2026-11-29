@@ -1,0 +1,264 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1384" height="672" viewBox="0 0 1384 672" role="img" aria-labelledby="title description">
+<title id="title">Portuguese (Portugal) — pt-PT</title>
+<desc id="description">US QWERTY. Base at bottom left, Shift at top left, AltGr at bottom right, Shift+AltGr at top right. Orange symbols are dead keys. Dotted circles are placeholders, not output.</desc>
+<rect width="1384" height="672" rx="18" fill="#0f172a"/>
+<g font-family="FreeSans, DejaVu Sans, sans-serif">
+<text x="32" y="40" font-size="26" fill="#f8fafc" text-anchor="start">US-Reformed Regional</text>
+<text x="32" y="76" font-size="23" fill="#38bdf8" text-anchor="start">pt-PT  |  Portuguese (Portugal)</text>
+<text x="1352" y="73" font-size="16" fill="#cbd5e1" text-anchor="end">Shift / Base: left     Shift+AltGr / AltGr: right</text>
+<rect x="32" y="100" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="42" y="165" font-size="21" fill="#cbd5e1" text-anchor="start">`</text>
+<text x="42" y="127" font-size="21" fill="#cbd5e1" text-anchor="start">~</text>
+<g transform="translate(81 139)" data-dead-key="grave" role="img" aria-label="Dead key: grave (◌̀)" fill="none" stroke="#fbbf24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><title>Dead key: grave (◌̀)</title><circle cx="12" cy="19" r="6" stroke-dasharray="0.5 3.2"/><path d="M8 3 15 8"/></g>
+<g transform="translate(81 101)" data-dead-key="tilde" role="img" aria-label="Dead key: tilde (◌̃)" fill="none" stroke="#fbbf24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><title>Dead key: tilde (◌̃)</title><circle cx="12" cy="19" r="6" stroke-dasharray="0.5 3.2"/><path d="M5 7C8 0 15 11 19 4"/></g>
+<rect x="120" y="100" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="130" y="165" font-size="21" fill="#cbd5e1" text-anchor="start">1</text>
+<text x="130" y="127" font-size="21" fill="#cbd5e1" text-anchor="start">!</text>
+<text x="193" y="165" font-size="21" fill="#38bdf8" text-anchor="end">¡</text>
+<text x="193" y="127" font-size="21" fill="#38bdf8" text-anchor="end">¹</text>
+<rect x="208" y="100" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="218" y="165" font-size="21" fill="#cbd5e1" text-anchor="start">2</text>
+<text x="218" y="127" font-size="21" fill="#cbd5e1" text-anchor="start">@</text>
+<text x="281" y="165" font-size="21" fill="#38bdf8" text-anchor="end">²</text>
+<g transform="translate(257 101)" data-dead-key="doubleacute" role="img" aria-label="Dead key: doubleacute (◌̋)" fill="none" stroke="#fbbf24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><title>Dead key: doubleacute (◌̋)</title><circle cx="12" cy="19" r="6" stroke-dasharray="0.5 3.2"/><path d="M5 8 10 2M12 8 17 2"/></g>
+<rect x="296" y="100" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="306" y="165" font-size="21" fill="#cbd5e1" text-anchor="start">3</text>
+<text x="306" y="127" font-size="21" fill="#cbd5e1" text-anchor="start">#</text>
+<text x="369" y="165" font-size="21" fill="#38bdf8" text-anchor="end">³</text>
+<rect x="384" y="100" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="394" y="165" font-size="21" fill="#cbd5e1" text-anchor="start">4</text>
+<text x="394" y="127" font-size="21" fill="#cbd5e1" text-anchor="start">$</text>
+<text x="457" y="165" font-size="21" fill="#38bdf8" text-anchor="end">£</text>
+<g transform="translate(433 101)" data-dead-key="currency" role="img" aria-label="Dead key: currency (¤)" fill="none" stroke="#fbbf24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><title>Dead key: currency (¤)</title><circle cx="12" cy="18" r="5"/><path d="M8 14 5 11M16 14 19 11M8 22 5 25M16 22 19 25"/></g>
+<rect x="472" y="100" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="482" y="165" font-size="21" fill="#cbd5e1" text-anchor="start">5</text>
+<text x="482" y="127" font-size="21" fill="#cbd5e1" text-anchor="start">%</text>
+<text x="545" y="165" font-size="21" fill="#38bdf8" text-anchor="end">€</text>
+<g transform="translate(521 101)" data-dead-key="caron" role="img" aria-label="Dead key: caron (◌̌)" fill="none" stroke="#fbbf24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><title>Dead key: caron (◌̌)</title><circle cx="12" cy="19" r="6" stroke-dasharray="0.5 3.2"/><path d="M6 2 12 8 18 2"/></g>
+<rect x="560" y="100" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="570" y="165" font-size="21" fill="#cbd5e1" text-anchor="start">6</text>
+<text x="570" y="127" font-size="21" fill="#cbd5e1" text-anchor="start">^</text>
+<text x="633" y="165" font-size="21" fill="#38bdf8" text-anchor="end">¼</text>
+<g transform="translate(609 101)" data-dead-key="circumflex" role="img" aria-label="Dead key: circumflex (◌̂)" fill="none" stroke="#fbbf24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><title>Dead key: circumflex (◌̂)</title><circle cx="12" cy="19" r="6" stroke-dasharray="0.5 3.2"/><path d="M6 8 12 2 18 8"/></g>
+<rect x="648" y="100" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="658" y="165" font-size="21" fill="#cbd5e1" text-anchor="start">7</text>
+<text x="658" y="127" font-size="21" fill="#cbd5e1" text-anchor="start">&amp;</text>
+<text x="721" y="165" font-size="21" fill="#38bdf8" text-anchor="end">½</text>
+<g transform="translate(697 101)" data-dead-key="cedilla" role="img" aria-label="Dead key: cedilla (◌̧)" fill="none" stroke="#fbbf24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><title>Dead key: cedilla (◌̧)</title><circle cx="12" cy="19" r="6" stroke-dasharray="0.5 3.2"/><path d="M13 25 10 28C17 27 17 33 11 32"/></g>
+<rect x="736" y="100" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="746" y="165" font-size="21" fill="#cbd5e1" text-anchor="start">8</text>
+<text x="746" y="127" font-size="21" fill="#cbd5e1" text-anchor="start">*</text>
+<text x="809" y="165" font-size="21" fill="#38bdf8" text-anchor="end">¾</text>
+<g transform="translate(785 101)" data-dead-key="ogonek" role="img" aria-label="Dead key: ogonek (◌̨)" fill="none" stroke="#fbbf24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><title>Dead key: ogonek (◌̨)</title><circle cx="12" cy="19" r="6" stroke-dasharray="0.5 3.2"/><path d="M16 24C8 31 12 35 18 31"/></g>
+<rect x="824" y="100" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="834" y="165" font-size="21" fill="#cbd5e1" text-anchor="start">9</text>
+<text x="834" y="127" font-size="21" fill="#cbd5e1" text-anchor="start">(</text>
+<text x="897" y="165" font-size="21" fill="#38bdf8" text-anchor="end">‘</text>
+<g transform="translate(873 101)" data-dead-key="breve" role="img" aria-label="Dead key: breve (◌̆)" fill="none" stroke="#fbbf24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><title>Dead key: breve (◌̆)</title><circle cx="12" cy="19" r="6" stroke-dasharray="0.5 3.2"/><path d="M6 3Q12 11 18 3"/></g>
+<rect x="912" y="100" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="922" y="165" font-size="21" fill="#cbd5e1" text-anchor="start">0</text>
+<text x="922" y="127" font-size="21" fill="#cbd5e1" text-anchor="start">)</text>
+<text x="985" y="165" font-size="21" fill="#38bdf8" text-anchor="end">’</text>
+<g transform="translate(961 101)" data-dead-key="overring" role="img" aria-label="Dead key: overring (◌̊)" fill="none" stroke="#fbbf24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><title>Dead key: overring (◌̊)</title><circle cx="12" cy="19" r="6" stroke-dasharray="0.5 3.2"/><circle cx="12" cy="4" r="3"/></g>
+<rect x="1000" y="100" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="1010" y="165" font-size="21" fill="#cbd5e1" text-anchor="start">-</text>
+<text x="1010" y="127" font-size="21" fill="#cbd5e1" text-anchor="start">_</text>
+<text x="1073" y="165" font-size="21" fill="#38bdf8" text-anchor="end">¥</text>
+<g transform="translate(1049 101)" data-dead-key="macron" role="img" aria-label="Dead key: macron (◌̄)" fill="none" stroke="#fbbf24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><title>Dead key: macron (◌̄)</title><circle cx="12" cy="19" r="6" stroke-dasharray="0.5 3.2"/><path d="M6 5H18"/></g>
+<rect x="1088" y="100" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="1098" y="165" font-size="21" fill="#cbd5e1" text-anchor="start">=</text>
+<text x="1098" y="127" font-size="21" fill="#cbd5e1" text-anchor="start">+</text>
+<text x="1161" y="165" font-size="21" fill="#38bdf8" text-anchor="end">×</text>
+<text x="1161" y="127" font-size="21" fill="#38bdf8" text-anchor="end">÷</text>
+<rect x="1176" y="100" width="171" height="80" rx="7" fill="#172033" stroke="#475569"/>
+<text x="1261.5" y="146" font-size="15" fill="#94a3b8" text-anchor="middle">Backspace</text>
+<rect x="32" y="188" width="127" height="80" rx="7" fill="#172033" stroke="#475569"/>
+<text x="95.5" y="234" font-size="15" fill="#94a3b8" text-anchor="middle">Tab</text>
+<rect x="164" y="188" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="174" y="253" font-size="21" fill="#cbd5e1" text-anchor="start">q</text>
+<text x="174" y="215" font-size="21" fill="#cbd5e1" text-anchor="start">Q</text>
+<text x="237" y="253" font-size="21" fill="#38bdf8" text-anchor="end">à</text>
+<text x="237" y="215" font-size="21" fill="#38bdf8" text-anchor="end">À</text>
+<rect x="252" y="188" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="262" y="253" font-size="21" fill="#cbd5e1" text-anchor="start">w</text>
+<text x="262" y="215" font-size="21" fill="#cbd5e1" text-anchor="start">W</text>
+<text x="325" y="253" font-size="21" fill="#38bdf8" text-anchor="end">â</text>
+<text x="325" y="215" font-size="21" fill="#38bdf8" text-anchor="end">Â</text>
+<rect x="340" y="188" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="350" y="253" font-size="21" fill="#cbd5e1" text-anchor="start">e</text>
+<text x="350" y="215" font-size="21" fill="#cbd5e1" text-anchor="start">E</text>
+<text x="413" y="253" font-size="21" fill="#38bdf8" text-anchor="end">é</text>
+<text x="413" y="215" font-size="21" fill="#38bdf8" text-anchor="end">É</text>
+<rect x="428" y="188" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="438" y="253" font-size="21" fill="#cbd5e1" text-anchor="start">r</text>
+<text x="438" y="215" font-size="21" fill="#cbd5e1" text-anchor="start">R</text>
+<text x="501" y="253" font-size="21" fill="#38bdf8" text-anchor="end">ê</text>
+<text x="501" y="215" font-size="21" fill="#38bdf8" text-anchor="end">Ê</text>
+<rect x="516" y="188" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="526" y="253" font-size="21" fill="#cbd5e1" text-anchor="start">t</text>
+<text x="526" y="215" font-size="21" fill="#cbd5e1" text-anchor="start">T</text>
+<text x="589" y="253" font-size="21" fill="#38bdf8" text-anchor="end">ã</text>
+<text x="589" y="215" font-size="21" fill="#38bdf8" text-anchor="end">Ã</text>
+<rect x="604" y="188" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="614" y="253" font-size="21" fill="#cbd5e1" text-anchor="start">y</text>
+<text x="614" y="215" font-size="21" fill="#cbd5e1" text-anchor="start">Y</text>
+<text x="677" y="253" font-size="21" fill="#38bdf8" text-anchor="end">õ</text>
+<text x="677" y="215" font-size="21" fill="#38bdf8" text-anchor="end">Õ</text>
+<rect x="692" y="188" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="702" y="253" font-size="21" fill="#cbd5e1" text-anchor="start">u</text>
+<text x="702" y="215" font-size="21" fill="#cbd5e1" text-anchor="start">U</text>
+<text x="765" y="253" font-size="21" fill="#38bdf8" text-anchor="end">ú</text>
+<text x="765" y="215" font-size="21" fill="#38bdf8" text-anchor="end">Ú</text>
+<rect x="780" y="188" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="790" y="253" font-size="21" fill="#cbd5e1" text-anchor="start">i</text>
+<text x="790" y="215" font-size="21" fill="#cbd5e1" text-anchor="start">I</text>
+<text x="853" y="253" font-size="21" fill="#38bdf8" text-anchor="end">í</text>
+<text x="853" y="215" font-size="21" fill="#38bdf8" text-anchor="end">Í</text>
+<rect x="868" y="188" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="878" y="253" font-size="21" fill="#cbd5e1" text-anchor="start">o</text>
+<text x="878" y="215" font-size="21" fill="#cbd5e1" text-anchor="start">O</text>
+<text x="941" y="253" font-size="21" fill="#38bdf8" text-anchor="end">ó</text>
+<text x="941" y="215" font-size="21" fill="#38bdf8" text-anchor="end">Ó</text>
+<rect x="956" y="188" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="966" y="253" font-size="21" fill="#cbd5e1" text-anchor="start">p</text>
+<text x="966" y="215" font-size="21" fill="#cbd5e1" text-anchor="start">P</text>
+<text x="1029" y="253" font-size="21" fill="#38bdf8" text-anchor="end">ô</text>
+<text x="1029" y="215" font-size="21" fill="#38bdf8" text-anchor="end">Ô</text>
+<rect x="1044" y="188" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="1054" y="253" font-size="21" fill="#cbd5e1" text-anchor="start">[</text>
+<text x="1054" y="215" font-size="21" fill="#cbd5e1" text-anchor="start">{</text>
+<text x="1117" y="253" font-size="21" fill="#38bdf8" text-anchor="end">«</text>
+<text x="1117" y="215" font-size="21" fill="#38bdf8" text-anchor="end">“</text>
+<rect x="1132" y="188" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="1142" y="253" font-size="21" fill="#cbd5e1" text-anchor="start">]</text>
+<text x="1142" y="215" font-size="21" fill="#cbd5e1" text-anchor="start">}</text>
+<text x="1205" y="253" font-size="21" fill="#38bdf8" text-anchor="end">»</text>
+<text x="1205" y="215" font-size="21" fill="#38bdf8" text-anchor="end">”</text>
+<rect x="1220" y="188" width="127" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="1230" y="253" font-size="21" fill="#cbd5e1" text-anchor="start">\</text>
+<text x="1230" y="215" font-size="21" fill="#cbd5e1" text-anchor="start">|</text>
+<text x="1337" y="253" font-size="21" fill="#38bdf8" text-anchor="end">¬</text>
+<text x="1337" y="215" font-size="21" fill="#38bdf8" text-anchor="end">¦</text>
+<rect x="32" y="276" width="149" height="80" rx="7" fill="#172033" stroke="#475569"/>
+<text x="106.5" y="322" font-size="15" fill="#94a3b8" text-anchor="middle">Caps</text>
+<rect x="186" y="276" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="196" y="341" font-size="21" fill="#cbd5e1" text-anchor="start">a</text>
+<text x="196" y="303" font-size="21" fill="#cbd5e1" text-anchor="start">A</text>
+<text x="259" y="341" font-size="21" fill="#38bdf8" text-anchor="end">á</text>
+<text x="259" y="303" font-size="21" fill="#38bdf8" text-anchor="end">Á</text>
+<rect x="274" y="276" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="284" y="341" font-size="21" fill="#cbd5e1" text-anchor="start">s</text>
+<text x="284" y="303" font-size="21" fill="#cbd5e1" text-anchor="start">S</text>
+<text x="347" y="341" font-size="21" fill="#38bdf8" text-anchor="end">ß</text>
+<text x="347" y="303" font-size="21" fill="#38bdf8" text-anchor="end">§</text>
+<rect x="362" y="276" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="372" y="341" font-size="21" fill="#cbd5e1" text-anchor="start">d</text>
+<text x="372" y="303" font-size="21" fill="#cbd5e1" text-anchor="start">D</text>
+<text x="435" y="341" font-size="21" fill="#38bdf8" text-anchor="end">ð</text>
+<text x="435" y="303" font-size="21" fill="#38bdf8" text-anchor="end">Ð</text>
+<rect x="450" y="276" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="460" y="341" font-size="21" fill="#cbd5e1" text-anchor="start">f</text>
+<text x="460" y="303" font-size="21" fill="#cbd5e1" text-anchor="start">F</text>
+<rect x="538" y="276" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="548" y="341" font-size="21" fill="#cbd5e1" text-anchor="start">g</text>
+<text x="548" y="303" font-size="21" fill="#cbd5e1" text-anchor="start">G</text>
+<rect x="626" y="276" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="636" y="341" font-size="21" fill="#cbd5e1" text-anchor="start">h</text>
+<text x="636" y="303" font-size="21" fill="#cbd5e1" text-anchor="start">H</text>
+<rect x="714" y="276" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="724" y="341" font-size="21" fill="#cbd5e1" text-anchor="start">j</text>
+<text x="724" y="303" font-size="21" fill="#cbd5e1" text-anchor="start">J</text>
+<rect x="802" y="276" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="812" y="341" font-size="21" fill="#cbd5e1" text-anchor="start">k</text>
+<text x="812" y="303" font-size="21" fill="#cbd5e1" text-anchor="start">K</text>
+<text x="875" y="341" font-size="21" fill="#38bdf8" text-anchor="end">œ</text>
+<text x="875" y="303" font-size="21" fill="#38bdf8" text-anchor="end">Œ</text>
+<rect x="890" y="276" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="900" y="341" font-size="21" fill="#cbd5e1" text-anchor="start">l</text>
+<text x="900" y="303" font-size="21" fill="#cbd5e1" text-anchor="start">L</text>
+<text x="963" y="341" font-size="21" fill="#38bdf8" text-anchor="end">ł</text>
+<text x="963" y="303" font-size="21" fill="#38bdf8" text-anchor="end">Ł</text>
+<rect x="978" y="276" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="988" y="341" font-size="21" fill="#cbd5e1" text-anchor="start">;</text>
+<text x="988" y="303" font-size="21" fill="#cbd5e1" text-anchor="start">:</text>
+<text x="1051" y="341" font-size="21" fill="#38bdf8" text-anchor="end">¶</text>
+<text x="1051" y="303" font-size="21" fill="#38bdf8" text-anchor="end">°</text>
+<rect x="1066" y="276" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="1076" y="341" font-size="21" fill="#cbd5e1" text-anchor="start">&#x27;</text>
+<text x="1076" y="303" font-size="21" fill="#cbd5e1" text-anchor="start">&quot;</text>
+<g transform="translate(1115 315)" data-dead-key="acute" role="img" aria-label="Dead key: acute (◌́)" fill="none" stroke="#fbbf24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><title>Dead key: acute (◌́)</title><circle cx="12" cy="19" r="6" stroke-dasharray="0.5 3.2"/><path d="M9 8 16 2"/></g>
+<g transform="translate(1115 277)" data-dead-key="diaeresis" role="img" aria-label="Dead key: diaeresis (◌̈)" fill="none" stroke="#fbbf24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><title>Dead key: diaeresis (◌̈)</title><circle cx="12" cy="19" r="6" stroke-dasharray="0.5 3.2"/><circle cx="8" cy="4" r="1" fill="#fbbf24"/><circle cx="16" cy="4" r="1" fill="#fbbf24"/></g>
+<rect x="1154" y="276" width="193" height="80" rx="7" fill="#172033" stroke="#475569"/>
+<text x="1250.5" y="322" font-size="15" fill="#94a3b8" text-anchor="middle">Enter</text>
+<rect x="32" y="364" width="193" height="80" rx="7" fill="#172033" stroke="#475569"/>
+<text x="128.5" y="410" font-size="15" fill="#94a3b8" text-anchor="middle">Shift</text>
+<rect x="230" y="364" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="240" y="429" font-size="21" fill="#cbd5e1" text-anchor="start">z</text>
+<text x="240" y="391" font-size="21" fill="#cbd5e1" text-anchor="start">Z</text>
+<text x="303" y="429" font-size="21" fill="#38bdf8" text-anchor="end">æ</text>
+<text x="303" y="391" font-size="21" fill="#38bdf8" text-anchor="end">Æ</text>
+<rect x="318" y="364" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="328" y="429" font-size="21" fill="#cbd5e1" text-anchor="start">x</text>
+<text x="328" y="391" font-size="21" fill="#cbd5e1" text-anchor="start">X</text>
+<rect x="406" y="364" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="416" y="429" font-size="21" fill="#cbd5e1" text-anchor="start">c</text>
+<text x="416" y="391" font-size="21" fill="#cbd5e1" text-anchor="start">C</text>
+<text x="479" y="429" font-size="21" fill="#38bdf8" text-anchor="end">ç</text>
+<text x="479" y="391" font-size="21" fill="#38bdf8" text-anchor="end">Ç</text>
+<rect x="494" y="364" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="504" y="429" font-size="21" fill="#cbd5e1" text-anchor="start">v</text>
+<text x="504" y="391" font-size="21" fill="#cbd5e1" text-anchor="start">V</text>
+<text x="567" y="429" font-size="21" fill="#38bdf8" text-anchor="end">©</text>
+<text x="567" y="391" font-size="21" fill="#38bdf8" text-anchor="end">¢</text>
+<rect x="582" y="364" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="592" y="429" font-size="21" fill="#cbd5e1" text-anchor="start">b</text>
+<text x="592" y="391" font-size="21" fill="#cbd5e1" text-anchor="start">B</text>
+<rect x="670" y="364" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="680" y="429" font-size="21" fill="#cbd5e1" text-anchor="start">n</text>
+<text x="680" y="391" font-size="21" fill="#cbd5e1" text-anchor="start">N</text>
+<text x="743" y="429" font-size="21" fill="#38bdf8" text-anchor="end">ñ</text>
+<text x="743" y="391" font-size="21" fill="#38bdf8" text-anchor="end">Ñ</text>
+<rect x="758" y="364" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="768" y="429" font-size="21" fill="#cbd5e1" text-anchor="start">m</text>
+<text x="768" y="391" font-size="21" fill="#cbd5e1" text-anchor="start">M</text>
+<text x="831" y="429" font-size="21" fill="#38bdf8" text-anchor="end">µ</text>
+<rect x="846" y="364" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="856" y="429" font-size="21" fill="#cbd5e1" text-anchor="start">,</text>
+<text x="856" y="391" font-size="21" fill="#cbd5e1" text-anchor="start">&lt;</text>
+<text x="919" y="429" font-size="21" fill="#38bdf8" text-anchor="end">º</text>
+<text x="919" y="391" font-size="21" fill="#38bdf8" text-anchor="end">ª</text>
+<rect x="934" y="364" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="944" y="429" font-size="21" fill="#cbd5e1" text-anchor="start">.</text>
+<text x="944" y="391" font-size="21" fill="#cbd5e1" text-anchor="start">&gt;</text>
+<g transform="translate(983 403)" data-dead-key="underdot" role="img" aria-label="Dead key: underdot (◌̣)" fill="none" stroke="#fbbf24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><title>Dead key: underdot (◌̣)</title><circle cx="12" cy="19" r="6" stroke-dasharray="0.5 3.2"/><circle cx="12" cy="30" r="1" fill="#fbbf24"/></g>
+<g transform="translate(983 365)" data-dead-key="overdot" role="img" aria-label="Dead key: overdot (◌̇)" fill="none" stroke="#fbbf24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><title>Dead key: overdot (◌̇)</title><circle cx="12" cy="19" r="6" stroke-dasharray="0.5 3.2"/><circle cx="12" cy="4" r="1" fill="#fbbf24"/></g>
+<rect x="1022" y="364" width="83" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="1032" y="429" font-size="21" fill="#cbd5e1" text-anchor="start">/</text>
+<text x="1032" y="391" font-size="21" fill="#cbd5e1" text-anchor="start">?</text>
+<text x="1095" y="429" font-size="21" fill="#38bdf8" text-anchor="end">¿</text>
+<g transform="translate(1071 365)" data-dead-key="solidus" role="img" aria-label="Dead key: solidus (◌̷)" fill="none" stroke="#fbbf24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><title>Dead key: solidus (◌̷)</title><circle cx="12" cy="19" r="6" stroke-dasharray="0.5 3.2"/><path d="M5 28 19 9"/></g>
+<rect x="1110" y="364" width="237" height="80" rx="7" fill="#172033" stroke="#475569"/>
+<text x="1228.5" y="410" font-size="15" fill="#94a3b8" text-anchor="middle">Shift</text>
+<rect x="32" y="452" width="105" height="80" rx="7" fill="#172033" stroke="#475569"/>
+<text x="84.5" y="498" font-size="15" fill="#94a3b8" text-anchor="middle">Ctrl</text>
+<rect x="142" y="452" width="105" height="80" rx="7" fill="#172033" stroke="#475569"/>
+<text x="194.5" y="498" font-size="15" fill="#94a3b8" text-anchor="middle">Win</text>
+<rect x="252" y="452" width="105" height="80" rx="7" fill="#172033" stroke="#475569"/>
+<text x="304.5" y="498" font-size="15" fill="#94a3b8" text-anchor="middle">Alt</text>
+<rect x="362" y="452" width="545" height="80" rx="7" fill="#1e293b" stroke="#475569"/>
+<text x="372" y="517" font-size="17" fill="#cbd5e1" text-anchor="start">Space</text>
+<text x="372" y="479" font-size="17" fill="#cbd5e1" text-anchor="start">Space</text>
+<g role="img" aria-label="No-break space (U+00A0)"><title>No-break space (U+00A0)</title><rect x="859" y="504" width="38" height="17" rx="4" fill="#164e63"/><text x="878" y="517" font-size="11" fill="#e0f2fe" text-anchor="middle">NBSP</text></g>
+<g role="img" aria-label="Zero-width space (U+200B)"><title>Zero-width space (U+200B)</title><rect x="859" y="466" width="38" height="17" rx="4" fill="#164e63"/><text x="878" y="479" font-size="11" fill="#e0f2fe" text-anchor="middle">ZWSP</text></g>
+<rect x="912" y="452" width="105" height="80" rx="7" fill="#172033" stroke="#475569"/>
+<text x="964.5" y="498" font-size="15" fill="#94a3b8" text-anchor="middle">AltGr</text>
+<rect x="1022" y="452" width="105" height="80" rx="7" fill="#172033" stroke="#475569"/>
+<text x="1074.5" y="498" font-size="15" fill="#94a3b8" text-anchor="middle">Win</text>
+<rect x="1132" y="452" width="105" height="80" rx="7" fill="#172033" stroke="#475569"/>
+<text x="1184.5" y="498" font-size="15" fill="#94a3b8" text-anchor="middle">Menu</text>
+<rect x="1242" y="452" width="105" height="80" rx="7" fill="#172033" stroke="#475569"/>
+<text x="1294.5" y="498" font-size="15" fill="#94a3b8" text-anchor="middle">Ctrl</text>
+<text x="32" y="572" font-size="17" fill="#38bdf8" text-anchor="start">Blue: AltGr   |   Orange: dead key, then a letter   |   Dotted circle: accent placeholder</text>
+<text x="32" y="606" font-size="20" fill="#e2e8f0" text-anchor="start">Direct characters: á à â ã é ê í ó ô õ ú ç</text>
+<text x="32" y="643" font-size="15" fill="#94a3b8" text-anchor="start">NBSP = no-break space (U+00A0)  ·  NNBSP = narrow no-break space (U+202F)  ·  ZWSP = zero-width space (U+200B)</text>
+</g></svg>
